@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Not needed on the server
+.venv
+.cache
+.pytest_cache
+__pycache__
+out
+tests
+docs
+info.txt
+requirements-dev.txt
+.ghostrun_cache
+mobile
+
+recording/
+video/

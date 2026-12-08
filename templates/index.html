@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#061420">
+    <title>मंडी काका</title>
+    <link rel="icon" type="image/webp" href="{{ url_for('static', path='/kaka-avatar.webp') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
+    <script type="module" src="{{ url_for('static', path='/app.js') }}"></script>
+    <script type="module" src="{{ url_for('static', path='/panels.js') }}"></script>
+  </head>
+  <body>
+    {% set avatar_url = url_for('static', path='/kaka-avatar.webp') %}
+    <div class="splash" aria-hidden="true" data-splash>
+      <div class="splash__center">
+        <div class="splash__portrait">
+          <img src="{{ avatar_url }}" alt="" width="128" height="128">
+          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" pathLength="100"/></svg>
+        </div>
+        <p class="splash__title">मंडी काका</p>
+        <span class="splash__rule"></span>
+        <p class="splash__tagline">अब मंडी का फैसला, समझदारी से</p>
+      </div>
+      <div class="splash__foot">
+        <div class="splash__wave"><i></i><i></i><i></i><i></i><i></i></div>
+        <p>अवधी · भोजपुरी · हिंदी</p>
+      </div>
+    </div>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="site-brand" href="{{ url_for('index') }}">
+          <img class="avatar avatar--brand" src="{{ avatar_url }}" alt="" width="46" height="46">
+          <div class="site-brand__copy">
+            <h1 class="site-brand__title">मंडी काका</h1>
+            <p class="site-brand__subtitle">अब मंडी का फैसला, समझदारी से</p>
+          </div>
+        </a>
+        <nav class="header-actions">
+          <button type="button" data-open-rates>मंडी भाव</button>
+          <button type="button" data-open-history>पुरानी बातें</button>
+        </nav>
+      </header>
+
+      <main class="app-content">
+        <div class="feed" data-feed>
+          <section class="welcome" aria-labelledby="welcome-title" data-welcome>
+            <div class="welcome__portrait">
+              <img class="avatar" src="{{ avatar_url }}" alt="" width="132" height="132">
+            </div>
+            <h2 id="welcome-title">राम-राम! काका से पूछिए</h2>
+            <p>माइक दबाइए और अपनी बोली में बात कीजिए।</p>
+            <ul class="examples" aria-label="ऐसे पूछिए">
+              <li>“आलू का रेट का चलत है?”</li>
+              <li>“लखनऊ ले जाई कि बाराबंकी?”</li>
+              <li>“गेहूँ बेचूँ कि रुकूँ?”</li>
+            </ul>
+          </section>
+
+          <section class="conversation" role="log" aria-label="काका से बातचीत" data-conversation hidden></section>
+        </div>
+
+        <div class="insight" data-insight hidden></div>
+
+        <section class="voice" aria-label="बातचीत का माइक" data-voice data-state="idle">
+          <div class="waveform" aria-hidden="true" data-waveform hidden>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <button type="button" class="mic-button" aria-label="काका से बात शुरू करें" data-mic>
+            <span class="mic-icon" aria-hidden="true"><span></span></span>
+          </button>
+          <p class="voice-status" role="status" data-voice-status>बात शुरू करें</p>
+          <ul class="languages" aria-label="उपलब्ध बोलियाँ">
+            <li>अवधी</li>
+            <li>भोजपुरी</li>
+            <li>हिंदी</li>
+          </ul>
+          <p class="privacy-note">आपकी आवाज़ Google AI से समझी जाती है। बातचीत की लिखावट 7 दिन रहती है। <a href="/privacy">निजता</a></p>
+          <button class="location-button interrupt-button" type="button" data-interrupt>रुकिए, हमें बोलना है</button>
+        </section>
+      </main>
+
+      <dialog class="panel" aria-labelledby="panel-title" data-panel>
+        <header class="panel__header">
+          <h2 id="panel-title" data-panel-title></h2>
+          <button type="button" aria-label="बंद करें" data-panel-close>✕</button>
+        </header>
+        <div class="panel__body" data-panel-body></div>
+      </dialog>
+    </div>
+  </body>
+</html>

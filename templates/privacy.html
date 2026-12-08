@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>निजता · मंडी काका</title>
+    <style>
+      body { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; font-family: "Noto Sans Devanagari", system-ui, sans-serif;
+             line-height: 1.6; color: #183735; background: #f4f7f3; }
+      h1 { color: #093e41; } h2 { font-size: 1.05rem; color: #0b5756; margin-top: 1.75rem; }
+      a { color: #0b5756; }
+    </style>
+  </head>
+  <body>
+    <p><a href="/">← वापस</a></p>
+    <h1>आपकी जानकारी का क्या होता है</h1>
+
+    <h2>आपकी आवाज़</h2>
+    <p>बात करते समय आपकी आवाज़ जवाब बनाने के लिए Google Gemini को भेजी जाती है। उस पर Google की शर्तें लागू होती हैं।
+      सेवा जाँचने और सुधारने के लिए बातचीत की लिखावट रखी जाती है (आवाज़ नहीं), सिर्फ़ हमारी टीम देख सकती है, और 7 दिन बाद मिटा दी जाती है। फ़ोन से बात करने पर कॉल VoiceLink कंपनी से होकर आती है, और उनकी अपनी नीति लागू होती है।</p>
+
+    <h2>फसल, जगह और मात्रा</h2>
+    <p>बातचीत जारी रखने के लिए ये बातें Google Firestore में रखी जा सकती हैं। कॉल बंद करने पर हटा दी जाती हैं;
+      कनेक्शन टूट जाए तो 30 मिनट बाद इस्तेमाल नहीं होतीं।</p>
+
+    <h2>इस्तेमाल का हिसाब</h2>
+    <p>सेवा सुधारने और सीमा तय करने के लिए हम गिनती रखते हैं: आपका नाम अगर आप बताएँ, कब और कितनी देर बात हुई, कौन फसल पूछी, कौन गाँव बताया, बोली और 👍/👎।
+      फ़ोन में आपका नंबर नहीं, सिर्फ़ आखिरी चार अंक और एक बदला हुआ कोड रहता है।
+      ऐप में एक बेतरतीब पहचान आपके फ़ोन में रहती है।</p>
+
+    <h2>लोकेशन</h2>
+    <p>आपकी लोकेशन तभी ली जाती है जब आप खुद साझा करें। दूरी निकालने के लिए लोकेशन या गाँव का नाम openrouteservice को भेजा जाता है।</p>
+
+    <h2>पुरानी बातें</h2>
+    <p>आपके फ़ोन या ब्राउज़र में रखी पुरानी बातें “पुरानी बातें” में जाकर मिटा सकते हैं। इससे हमारी 7 दिन वाली कॉपी नहीं मिटती।</p>
+
+    <h2>भाव के बारे में</h2>
+    <p>भाव Agmarknet की थोक रिपोर्ट से हैं और कुछ दिन पुराने हो सकते हैं। काका आने वाले भाव का अंदाज़ा नहीं देते,
+      और बोलने में गलती कर सकते हैं। बेचने से पहले मंडी में भाव पक्का कर लें।</p>
+
+    <h2 lang="en">In English</h2>
+    <p lang="en">Your voice is sent to Google Gemini to produce replies; Google's terms apply. No call audio is stored. Transcripts
+      are kept to check and improve the service, seen only by our team, and deleted after 7 days. Phone calls pass through VoiceLink under its own policy. Crop, place and quantity may be held in Google
+      Firestore to continue a call; they are deleted when you hang up, and are not used after 30 minutes otherwise.
+      Location is read only when you share it, and is sent to openrouteservice for distances. We keep your name if you tell it, and usage counts (time, length, crop, village, language, rating) to improve the service and set limits. For phone callers only the last four digits and a keyed fingerprint of the number are kept. Kaka may ask your name; you need not give it. Hosting logs are kept by Vercel.</p>
+  </body>
+</html>

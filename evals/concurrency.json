@@ -1,0 +1,35 @@
+{
+ "date": "08 December 2026",
+ "levels": [
+  {
+   "at_once": 1,
+   "succeeded": 1,
+   "median_seconds": 1.8,
+   "slowest_seconds": 1.8,
+   "errors": []
+  },
+  {
+   "at_once": 3,
+   "succeeded": 3,
+   "median_seconds": 1.8,
+   "slowest_seconds": 2.2,
+   "errors": []
+  },
+  {
+   "at_once": 5,
+   "succeeded": 5,
+   "median_seconds": 2.0,
+   "slowest_seconds": 2.2,
+   "errors": []
+  },
+  {
+   "at_once": 10,
+   "succeeded": 7,
+   "median_seconds": 2.1,
+   "slowest_seconds": 2.4,
+   "errors": [
+    "1011 None. You exceeded your current quota, please check your plan and billing details. For more information on this err"
+   ]
+  }
+ ]
+}

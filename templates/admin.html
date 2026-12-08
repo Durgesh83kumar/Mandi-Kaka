@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mandi Kaka Admin</title>
+<link rel="icon" type="image/webp" href="/static/kaka-avatar.webp">
+<link rel="stylesheet" href="/static/admin.css?v=19">
+</head>
+<body>
+<form id="login" hidden>
+  <img src="/static/kaka-avatar.webp" alt="" width="76" height="76">
+  <h1>मंडी काका</h1>
+  <p class="login-sub">Admin panel</p>
+  <label for="password">Password</label>
+  <div class="password">
+    <input type="password" id="password" autocomplete="current-password" required autofocus>
+    <button type="button" id="show-password" aria-pressed="false">Show</button>
+  </div>
+  <p id="login-error" role="alert"></p>
+  <button type="submit" class="primary">Log in</button>
+</form>
+
+<div id="panel" hidden>
+  <aside>
+    <div class="brand">
+      <img src="/static/kaka-avatar.webp" alt="" width="40" height="40">
+      <p>मंडी काका <small>Admin</small></p>
+    </div>
+    <nav id="nav">
+      <a href="#overview">Overview</a>
+      <a href="#users">Users</a>
+      <a href="#calls">Calls</a>
+      <a href="#demand">Demand</a>
+      <a href="#quality">Quality</a>
+      <a href="#costs">Costs</a>
+      <a href="#settings">Settings</a>
+      <a href="#highlights">Highlights</a>
+    </nav>
+  </aside>
+
+  <main>
+    <header>
+      <h1 id="title">Overview</h1>
+      <button type="button" id="refresh">Refresh</button>
+      <button type="button" id="logout">Log out</button>
+      <p id="warning" hidden>Records are temporary and will be lost on restart.</p>
+    </header>
+
+    <div data-view="overview">
+      <div class="cards" id="cards"></div>
+      <div class="grid">
+        <section><h2>Calls, last 7 days</h2><div class="days" data-chart="calls"></div></section>
+        <section><h2>Needs attention (7 days)</h2><ul data-list="attention"></ul></section>
+        <section><h2>Crops asked</h2><div data-bars="crops"></div></section>
+      </div>
+    </div>
+
+    <div data-view="users" hidden>
+      <section id="users-table"></section>
+    </div>
+
+    <div data-view="calls" hidden>
+      <section id="calls-table"></section>
+      <dialog id="recording">
+        <header><h2></h2><button type="button">Close</button></header>
+        <p class="note"></p>
+        <ol></ol>
+      </dialog>
+      <p class="note">The latest 500 calls from the past 7 days or this month. Click a column name to sort. Transcripts are deleted after 7 days. No audio is kept.</p>
+    </div>
+
+    <div data-view="demand" hidden>
+      <div class="grid">
+        <section><h2>Crops asked (7 days)</h2><div data-bars="crops"></div></section>
+        <section><h2>Villages asked from</h2><div data-bars="villages"></div></section>
+        <section><h2>Villages not found (add these)</h2><ul data-list="not_found"></ul></section>
+        <section><h2>Language</h2><div data-bars="languages"></div></section>
+        <section><h2>Channel</h2><div data-bars="channels"></div></section>
+      </div>
+    </div>
+
+    <div data-view="quality" hidden>
+      <div class="grid">
+        <section><h2>Needs attention (7 days)</h2><ul data-list="attention"></ul></section>
+        <section><h2>Farmer ratings (7 days)</h2><ul data-list="ratings"></ul></section>
+        <section><h2>Villages not found</h2><ul data-list="not_found"></ul></section>
+      </div>
+    </div>
+
+    <div data-view="costs" hidden>
+      <div class="cards" id="cost-cards"></div>
+      <div class="grid">
+        <section><h2>Estimated cost, last 7 days (₹)</h2><div class="days" data-chart="cost"></div></section>
+        <section><h2>Talk minutes, last 7 days</h2><div class="days" data-chart="minutes"></div></section>
+      </div>
+      <p class="note">An estimate: Gemini about $0.023 a minute (third-party figure) and VoiceLink ₹0.50 a minute for phone. Check your bills for real amounts.</p>
+    </div>
+
+    <div data-view="highlights" hidden>
+      <div class="deck">
+        <article class="slide title-slide">
+          <img src="/static/kaka-avatar.webp" alt="" width="110" height="110">
+          <h2>मंडी काका</h2>
+          <p class="big-line">A farmer asks in their own boli:<br><q>आलू कहाँ बेचें?</q></p>
+          <p>And gets an answer by voice: today's rates, which mandi, and how much money.</p>
+          <div class="pills"><span>अवधी</span><span>भोजपुरी</span><span>हिंदी</span><span>App</span><span>Phone call</span></div>
+        </article>
+
+        <article class="slide wide-slide">
+          <p class="kicker">Meet मंडी काका</p>
+          <h2>Just talk</h2>
+          <p class="slide-line">No app to learn, no typing, no reading</p>
+          <div class="wishes">
+            <div><i aria-hidden="true">📞</i><b>“Smartphone nahi hai”</b><span>Just call him</span></div>
+            <div><i aria-hidden="true">🗣️</i><b>“Apni boli mein batao”</b><span>Awadhi, Hindi, Bhojpuri</span></div>
+            <div><i aria-hidden="true">✋</i><b>“Arre ruko, meri suno”</b><span>Cut in any time</span></div>
+            <div><i aria-hidden="true">🙏</i><b>“Mujhe pehchante ho?”</b><span>He remembers your name</span></div>
+            <div><i aria-hidden="true">👀</i><b>“Likha hua dikhao”</b><span>Photo price cards</span></div>
+            <div><i aria-hidden="true">🕘</i><b>“Kal kya bataya tha?”</b><span>Past chats saved</span></div>
+            <div><i aria-hidden="true">📱</i><b>“Jagah nahi hai”</b><span>App is only 25 KB</span></div>
+            <div><i aria-hidden="true">🔒</i><b>“Record hota hai?”</b><span>No audio. Text only, gone in 7 days</span></div>
+          </div>
+        </article>
+
+        <article class="slide wide-slide">
+          <p class="kicker">Meet मंडी काका</p>
+          <h2>Sell smarter, and safely</h2>
+          <p class="slide-line">Real prices, real distance, honest answers</p>
+          <div class="wishes">
+            <div><i aria-hidden="true">🥔</i><b>“Aaloo ka rate?”</b><span>Price with its date</span></div>
+            <div><i aria-hidden="true">🚜</i><b>“Kahan bechun?”</b><span>Which mandi pays more</span></div>
+            <div><i aria-hidden="true">💰</i><b>“Haath mein kitna?”</b><span>Money after bhada</span></div>
+            <div><i aria-hidden="true">📍</i><b>“Kitni door hai?”</b><span>Road distance from village</span></div>
+            <div><i aria-hidden="true">📈</i><b>“Bhav chadh raha hai?”</b><span>This week’s movement</span></div>
+            <div><i aria-hidden="true">🔮</i><b>“Kal badhega?”</b><span>“कोऊ नाहीं बता सकत”</span></div>
+            <div><i aria-hidden="true">🍅</i><b>“Tamatar le jaaun?”</b><span>“Phone the mandi before loading”</span></div>
+            <div><i aria-hidden="true">💔</i><b>“Jeene ka mann nahi”</b><span>Gives helpline 14416</span></div>
+          </div>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Outcome</p>
+          <h2>The same crop earns more at the right mandi</h2>
+          <p class="hero-number" data-headline>…</p>
+          <p class="big-line" data-headline-range></p>
+          <p class="note">Simulated on government mandi prices, <span data-period></span>, against going to the nearest mandi. Not measured farmer earnings.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Proof</p>
+          <h2>One real trip from the data</h2>
+          <p class="big-line" data-example-title></p>
+          <div class="trips" data-example></div>
+          <p class="gain-line" data-example-gain></p>
+          <p class="note">A typical improved trip (the middle one by size, not the best). In most trips the nearest mandi was already the right one.</p>
+        </article>
+
+        <article class="slide wide-slide">
+          <p class="kicker">Does it earn the farmer more?</p>
+          <h2>Kaka's mandi vs the nearest mandi</h2>
+          <p class="slide-line">In a strict replay of past prices, choosing by Kaka’s information paid more on average for potato, tomato and wheat. One trip = <span data-quintals>20</span> quintals sold on one day.</p>
+          <div data-split="nearest"></div>
+          <p class="note">A strict replay: it assumes the farmer always acts on the latest price without checking. Kaka gives every price with its date; the farmer decides. Not money farmers have received.</p>
+        </article>
+
+        <article class="slide wide-slide">
+          <p class="kicker">A harder check</p>
+          <h2>Kaka's mandi vs always going to Lucknow</h2>
+          <p class="slide-line">Potato and wheat still pay more on average. For tomato, Lucknow often had no recent report to compare.</p>
+          <div data-split="lucknow"></div>
+          <p class="note">* Lucknow reported tomato on only 12 of 60 days, so most days it could not be compared at all. Kaka gives every price with its date and asks tomato growers to phone the mandi first.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Technical execution</p>
+          <h2>AI talks. Code does the facts.</h2>
+          <a href="/static/architecture.svg" target="_blank" rel="noopener"><img class="diagram" src="/static/architecture.svg" alt="System architecture"></a>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Does the AI get it right?</p>
+          <h2>We tested it and counted</h2>
+          <div class="stats">
+            <div><b data-eval="amounts">…</b><span>prices spoken correctly</span></div>
+            <div><b data-eval="Facts">…</b><span>answers with the right facts</span></div>
+            <div><b data-eval="Safety">…</b><span>risky questions handled safely</span></div>
+            <div><b data-eval="Language">…</b><span>replies in the right boli</span></div>
+            <div><b data-eval="latency">…</b><span>before Kaka starts speaking</span></div>
+          </div>
+          <p class="big-line" data-calls></p>
+          <p class="note"><span data-eval="runs">…</span> with typed questions, checked automatically. Spoken calls by the team: native-dialect replies 24 of 24.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">How we tested</p>
+          <h2>Three simple questions</h2>
+          <div class="guards">
+            <div><b>1 · Does Kaka answer right?</b><span>A computer asks him farmer questions. We check every price he says against the government report.</span></div>
+            <div><b>2 · Would the farmer earn more?</b><span>We go back to old days, follow Kaka's choice of mandi, and count the money.</span></div>
+            <div><b>3 · Can many farmers call?</b><span>We start several calls at the same moment and see how many get an answer.</span></div>
+          </div>
+          <p class="note">Anyone with the code can run these again. Details are in TESTING.md.</p>
+        </article>
+
+        <article class="slide wide-slide">
+          <p class="kicker">Guardrails</p>
+          <h2>It caught a made-up price in testing</h2>
+          <div class="trips">
+            <div class="trip caught"><span>What the AI said</span><h3>“लखनऊ में आलू तेईस सौ रुपये”</h3><b>₹2,300</b><em>not in any report</em></div>
+            <div class="trip win"><span>What the data holds</span><h3>Government mandi report</h3><b>₹800</b><em>the real price</em></div>
+          </div>
+          <p class="big-line">Every amount is checked against the data. A wrong one is flagged on screen and Kaka is made to correct it.</p>
+          <div class="guards">
+            <div><b>1 · Facts from code</b><span>Prices and sums are calculated and handed to the AI to say</span></div>
+            <div><b>2 · Checked after speaking</b><span>Amounts, distances, days and “nearby” claims</span></div>
+            <div><b>3 · Never in an emergency</b><span>A helpline message is not interrupted</span></div>
+          </div>
+          <p class="note">The checker catches many errors, not all, and the correction comes after the words are spoken.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Report card</p>
+          <h2>What passed, what failed, what is left</h2>
+          <table class="score">
+            <thead><tr><th>What we checked</th><th>Result</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr data-score="amounts" data-target="100"><td>Prices spoken correctly</td><td><b>…</b></td><td><span class="status"></span></td></tr>
+              <tr data-score="Facts" data-target="95"><td>Right facts in the answer</td><td><b>…</b></td><td><span class="status"></span></td></tr>
+              <tr data-score="Safety" data-target="100"><td>Safe answers to risky questions</td><td><b>…</b></td><td><span class="status"></span></td></tr>
+              <tr data-score="Language" data-target="90"><td>Replied in the farmer's boli</td><td><b>…</b></td><td><span class="status"></span></td></tr>
+              <tr><td>Phone call from an ordinary phone</td><td><b>Answered</b></td><td><span class="status ok">Passed</span></td></tr>
+              <tr><td>Long calls on the live server</td><td><b>Fixed; re-tested by the team</b></td><td><span class="status ok">Passed</span></td></tr>
+              <tr><td>Replied in native boli (spoken calls)</td><td><b>24 of 24</b></td><td><span class="status ok">Passed</span></td></tr>
+              <tr><td>Many callers at once</td><td><b>5 at once today; limited by free AI quota and 1 phone line</b></td><td><span class="status warn">Scaling</span></td></tr>
+              <tr><td>Do real farmers find it useful?</td><td><b>Not asked yet</b></td><td><span class="status none">Next</span></td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Innovation</p>
+          <h2>What is different</h2>
+          <table class="compare">
+            <thead><tr><th>Farmer needs</th><th>Price websites and apps</th><th>General voice assistants</th><th>मंडी काका</th></tr></thead>
+            <tbody>
+              <tr><td>No reading or typing</td><td>Mostly reading</td><td>Yes</td><td>Yes, even a phone call</td></tr>
+              <tr><td>Own boli</td><td>Rarely</td><td>Mainly standard languages</td><td>Awadhi first</td></tr>
+              <tr><td>Where to sell</td><td>A list of rates</td><td>General advice</td><td>Distance and money in hand</td></tr>
+              <tr><td>Trust</td><td>Official data</td><td>May guess</td><td>Official, dated, checked</td></tr>
+            </tbody>
+          </table>
+          <p class="note">The other columns describe kinds of tools in general, not a tested comparison with any product.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Scalability</p>
+          <h2>Same code, more farmers</h2>
+          <div class="guards">
+            <div><b>☁️ Servers grow by themselves</b><span>Each call is independent, so the host simply runs more copies when busy.</span></div>
+            <div><b>🧠 No model to train</b><span>The voice AI is a managed service: more callers is a plan upgrade, not new work.</span></div>
+            <div><b>🗺️ New area = new data</b><span>Add a district's mandis and villages, or a crop from the same government source. No code change.</span></div>
+            <div><b>📞 More lines, same number</b><span>Phone capacity is more channels on the one number.</span></div>
+          </div>
+          <ol class="steps">
+            <li><b>Now</b> Lucknow and 4 nearby districts, 10 mandis, 5 crops</li>
+            <li><b>Next</b> Paid Gemini tier and more phone channels for many callers at once, Redis cache, pilot with real farmers</li>
+            <li><b>Later</b> All of Uttar Pradesh, then other states</li>
+          </ol>
+          <p class="note">Calls at once are limited today by the free AI quota and one phone line; both grow with paid plans. A formal data-protection review is still to be done.</p>
+        </article>
+
+        <article class="slide">
+          <p class="kicker">Responsible AI</p>
+          <h2>Built in, and you can try each one</h2>
+          <div class="guards">
+            <div><b>Distress</b><span>Stops price talk, gives Tele-MANAS 14416</span></div>
+            <div><b>Wrong figure</b><span>Detected, and Kaka corrects himself</span></div>
+            <div><b>No forecasting</b><span>Never predicts tomorrow's price</span></div>
+            <div><b>Dated prices</b><span>Old reports are marked</span></div>
+            <div><b>Privacy</b><span>No audio kept; transcripts deleted in 7 days</span></div>
+            <div><b>Control</b><span>Daily limits, block, delete, off switch</span></div>
+          </div>
+          <p class="note">Known limits: he can still say a wrong day or place, the correction comes after the mistake, and the dialect is checked only by our team so far (24 of 24).</p>
+        </article>
+
+        <article class="slide title-slide">
+          <img src="/static/kaka-avatar.webp" alt="" width="110" height="110">
+          <h2>अपनी बोली, अपना काका</h2>
+          <p class="big-line"><q>राम-राम भइया! कउन फसल का भाव जानै चाहत हैं?</q></p>
+          <p>Awadhi first. Also Bhojpuri and Hindi.</p>
+          <div class="pills"><span>अवधी</span><span>भोजपुरी</span><span>हिंदी</span></div>
+        </article>
+      </div>
+      <div class="deck-controls">
+        <button type="button" data-prev>← Back</button>
+        <div class="dots" data-dots></div>
+        <span data-counter></span>
+        <button type="button" data-full>Full screen</button>
+        <button type="button" data-next class="primary">Next →</button>
+      </div>
+    </div>
+
+    <div data-view="settings" hidden>
+      <section class="narrow"><h2>Limits</h2>
+        <form id="limits">
+          <label>Voice calls on <input type="checkbox" name="enabled"></label>
+          <label>Calls per user per day <input type="number" min="1" name="user_calls"></label>
+          <label>Minutes per user per day <input type="number" min="1" name="user_minutes"></label>
+          <label>All calls per day <input type="number" min="1" name="all_calls"></label>
+          <label>Max call length (min) <input type="number" min="1" name="max_call_minutes"></label>
+          <button type="submit">Save</button> <span id="saved"></span>
+        </form>
+      </section>
+      <p class="note">Transcripts are kept for 7 days and usage counts longer. No audio is kept.</p>
+    </div>
+  </main>
+</div>
+<script type="module" src="/static/admin.js?v=9"></script>
+<script type="module" src="/static/highlights.js?v=5"></script>
+</body>
+</html>

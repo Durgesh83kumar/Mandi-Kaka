@@ -1,0 +1,54 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Local files
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+.vercel/
+/out/
+/voice_samples/
+/tests/hindi_question.wav
+/tests/kaka_reply.wav
+.ghostrun_cache/
+
+# Android WebView app: never commit the signing key
+mobile/build/
+mobile/*.apk
+mobile/*.keystore
+mobile/keystore-password.txt
+
+# Local presentation and design files
+/docs/*
+!/docs/architecture.svg
+
+# Other keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Logs, archives, editor and system files
+*.log
+*.tmp
+*.zip
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Screen recordings of test calls
+recording/
+
+# Demo video project
+video/
+
+# PowerPoint lock files
+~$*

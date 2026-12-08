@@ -1,0 +1,9 @@
+Current Daily Price of Various Commodities from Various Markets (Mandi)
+
+https://api.agmarknet.gov.in/v1/dashboard-data/
+
+अब मंडी का फैसला, समझदारी से
+this is our title and subtitle
+
+cd android
+powershell -ExecutionPolicy Bypass -File .\build-apk.ps1 -Domain YOUR-DOMAIN.vercel.app

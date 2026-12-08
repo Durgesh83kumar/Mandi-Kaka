@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1030" width="1600" height="1030" font-family="Inter, Segoe UI, Nirmala UI, Noto Sans Devanagari, sans-serif">
+<rect width="1600" height="1030" fill="#fbfcfb"/>
+<text x="40" y="36" font-size="25" fill="#14211f" font-weight="800" text-anchor="start">Farmer lane</text>
+<rect x="40" y="52" width="1520" height="142" rx="22" fill="#f4f6f5" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="148.0" cy="96" r="33" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(148.0 96) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-5" r="5"/><path d="M-10 11c0-12 20-12 20 0"/></g>
+<text x="148.0" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Farmer asks</text>
+<text x="148.0" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">in Awadhi, Bhojpuri, Hindi</text>
+<circle cx="365.5" cy="96" r="33" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(365.5 96) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-11" width="14" height="22" rx="3"/><path d="M-2 7h4"/></g>
+<text x="365.5" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">App or phone</text>
+<text x="365.5" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">tap the mic, or just call</text>
+<circle cx="583.0" cy="96" r="33" fill="#eaf1fe" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(583.0 96) scale(1.15)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -11q1.5 9.5 11 11q-9.5 1.5 -11 11q-1.5 -9.5 -11 -11q9.5 -1.5 11 -11z"/></g>
+<circle cx="556.0" cy="73" r="11.5" fill="#14211f"/>
+<text x="556.0" y="77.5" font-size="12" fill="#ffffff" font-weight="800" text-anchor="middle">1</text>
+<text x="574.0" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Understands</text>
+<rect x="622.9" y="141" width="26.8" height="17" rx="8" fill="#eaf1fe"/>
+<text x="636.3" y="154" font-size="10.5" fill="#2563eb" font-weight="800" text-anchor="middle">AI</text>
+<text x="583.0" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">Gemini Live, speech in</text>
+<circle cx="800.5" cy="96" r="33" fill="#e9f7ee" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(800.5 96) scale(1.15)" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -7l-7 7 7 7M5 -7l7 7 -7 7"/></g>
+<circle cx="773.5" cy="73" r="11.5" fill="#14211f"/>
+<text x="773.5" y="77.5" font-size="12" fill="#ffffff" font-weight="800" text-anchor="middle">2</text>
+<text x="791.5" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Looks up facts</text>
+<rect x="852.1" y="141" width="41.6" height="17" rx="8" fill="#e9f7ee"/>
+<text x="872.9" y="154" font-size="10.5" fill="#16a34a" font-weight="800" text-anchor="middle">CODE</text>
+<text x="800.5" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">prices, distance, sums</text>
+<circle cx="1018.0" cy="96" r="33" fill="#eaf1fe" stroke="#2563eb" stroke-width="1.8"/>
+<g transform="translate(1018.0 96) scale(1.15)" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -4h5l7 -6v20l-7 -6h-5zM6 -5q5 5 0 10M9 -9q9 9 0 18"/></g>
+<circle cx="991.0" cy="73" r="11.5" fill="#14211f"/>
+<text x="991.0" y="77.5" font-size="12" fill="#ffffff" font-weight="800" text-anchor="middle">3</text>
+<text x="1009.0" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Speaks answer</text>
+<rect x="1065.7" y="141" width="26.8" height="17" rx="8" fill="#eaf1fe"/>
+<text x="1079.1000000000001" y="154" font-size="10.5" fill="#2563eb" font-weight="800" text-anchor="middle">AI</text>
+<text x="1018.0" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">Gemini Live, in their boli</text>
+<circle cx="1235.5" cy="96" r="33" fill="#e9f7ee" stroke="#16a34a" stroke-width="1.8"/>
+<g transform="translate(1235.5 96) scale(1.15)" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-10" width="18" height="20" rx="3"/><path d="M-4 1l3 3 6 -7"/></g>
+<circle cx="1208.5" cy="73" r="11.5" fill="#14211f"/>
+<text x="1208.5" y="77.5" font-size="12" fill="#ffffff" font-weight="800" text-anchor="middle">4</text>
+<text x="1226.5" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Checks figures</text>
+<rect x="1287.1" y="141" width="41.6" height="17" rx="8" fill="#e9f7ee"/>
+<text x="1307.8999999999999" y="154" font-size="10.5" fill="#16a34a" font-weight="800" text-anchor="middle">CODE</text>
+<text x="1235.5" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">wrong one is corrected</text>
+<circle cx="1453.0" cy="96" r="33" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(1453.0 96) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-8" width="22" height="17" rx="3"/><path d="M3 0h8M-8 -8l12 -3v3"/></g>
+<text x="1453.0" y="154" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="middle">Farmer decides</text>
+<text x="1453.0" y="174" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">where to sell, or wait</text>
+<text x="40" y="232" font-size="25" fill="#14211f" font-weight="800" text-anchor="start">Inputs</text>
+<circle cx="112" cy="296" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(112 296) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-4" y="-11" width="8" height="14" rx="4"/><path d="M-8 -1a8 8 0 0 0 16 0M0 7v5M-5 12h10"/></g>
+<circle cx="143" cy="296" r="4" fill="#14211f"/>
+<text x="112" y="346" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Live voice</text>
+<text x="112" y="363" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">app or web mic</text>
+<circle cx="112" cy="410" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(112 410) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -9l5 -1 3 7 -4 3c2 5 5 8 10 10l3 -4 7 3 -1 5c-12 3 -26 -11 -23 -23z"/></g>
+<circle cx="143" cy="410" r="4" fill="#14211f"/>
+<text x="112" y="460" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Phone call</text>
+<text x="112" y="477" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">VoiceLink number</text>
+<circle cx="112" cy="524" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(112 524) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 10v-9M0 10v-19M9 10v-13"/></g>
+<circle cx="143" cy="524" r="4" fill="#14211f"/>
+<text x="112" y="574" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Mandi prices</text>
+<text x="112" y="591" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">Agmarknet, 15 days</text>
+<circle cx="112" cy="638" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(112 638) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 11c-12 -13 -8 -22 0 -22s12 9 0 22z"/><circle cx="0" cy="-3" r="3"/></g>
+<circle cx="143" cy="638" r="4" fill="#14211f"/>
+<text x="112" y="688" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Farmer's place</text>
+<text x="112" y="705" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">15,468 villages built in</text>
+<path d="M143 296 C215 296 205 478 280 478" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<path d="M143 410 C215 410 205 478 280 478" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<path d="M143 524 C215 524 205 478 280 478" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<path d="M143 638 C215 638 205 478 280 478" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<text x="330" y="392" font-size="22" fill="#14211f" font-weight="800" text-anchor="middle">Live session</text>
+<circle cx="330" cy="478" r="49" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(330 478) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 -3a10 10 0 1 0 1 7M11 -10v7h-7"/></g>
+<text x="330" y="550" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Join and remember</text>
+<text x="330" y="569" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">audio both ways, crop,</text>
+<text x="330" y="585" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">place, quantity, name</text>
+<path d="M380 478 C430 478 420 350 470 350" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<path d="M380 478 C430 478 420 592 470 592" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<rect x="470" y="224" width="470" height="262" rx="22" fill="#ffffff" stroke="#8fd0a6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="498" cy="251" r="5.5" fill="#16a34a"/>
+<text x="512" y="258" font-size="20" fill="#14211f" font-weight="800" text-anchor="start">Facts engine</text>
+<text x="668" y="258" font-size="13" fill="#6b7673" font-weight="400" text-anchor="start">plain code, not the model</text>
+<g transform="translate(530 300) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-7 -9h14M-7 -3h14M-3 -9c9 0 9 12 -3 12l10 8"/></g>
+<text x="530" y="330" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Latest price</text>
+<text x="530" y="346" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">per mandi</text>
+<g transform="translate(647 300) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle r="11"/><path d="M0 -6v6l5 3"/></g>
+<text x="647" y="330" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Report date</text>
+<text x="647" y="346" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">old ones marked</text>
+<g transform="translate(764 300) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 8l7 -8 5 4 10 -12M5 -9h6v6"/></g>
+<text x="764" y="330" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Week trend</text>
+<text x="764" y="346" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">up, down, steady</text>
+<g transform="translate(881 300) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -11l-6 22M5 -11l6 22M0 -9v4M0 -1v4M0 7v4"/></g>
+<text x="881" y="330" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Road distance</text>
+<text x="881" y="346" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">from their village</text>
+<g transform="translate(530 380) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-8" width="22" height="17" rx="3"/><path d="M3 0h8M-8 -8l12 -3v3"/></g>
+<text x="530" y="410" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Sale value</text>
+<text x="530" y="426" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">for their quintals</text>
+<g transform="translate(647 380) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -10v20M-6 10h12M-10 -6h20M-10 -6l-3 8h7zM10 -6l-3 8h7z"/></g>
+<text x="647" y="410" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Take-home</text>
+<text x="647" y="426" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">after freight</text>
+<g transform="translate(764 380) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 -3a10 10 0 1 0 1 7M11 -10v7h-7"/></g>
+<text x="764" y="410" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Worth going?</text>
+<text x="764" y="426" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">extra freight limit</text>
+<g transform="translate(881 380) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -10l12 20h-24zM0 -3v6M0 7v.5"/></g>
+<text x="881" y="410" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Tomato alert</text>
+<text x="881" y="426" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">phone mandi first</text>
+<text x="705" y="468" font-size="12.5" fill="#6b7673" font-weight="400" text-anchor="middle">10 mandis  ·  5 crops  ·  Lucknow and four districts around it</text>
+<rect x="470" y="514" width="470" height="162" rx="22" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="498" cy="541" r="5.5" fill="#14211f"/>
+<text x="512" y="548" font-size="20" fill="#14211f" font-weight="800" text-anchor="start">Safety and reliability</text>
+<g transform="translate(530 586) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -11l10 4v7c0 7 -5 10 -10 12c-5 -2 -10 -5 -10 -12v-7z"/><path d="M-4 0l3 3 5 -6"/></g>
+<text x="530" y="616" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Spoken figures</text>
+<text x="530" y="632" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">checked, corrected</text>
+<g transform="translate(647 586) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0q12 -13 24 0q-12 13 -24 0z"/><path d="M-9 9l18 -18"/></g>
+<text x="647" y="616" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">No forecasts</text>
+<text x="647" y="632" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">never predicts</text>
+<g transform="translate(764 586) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 9c-16 -10 -9 -22 0 -13c9 -9 16 3 0 13z"/></g>
+<text x="764" y="616" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Distress</text>
+<text x="764" y="632" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">helpline 14416</text>
+<g transform="translate(881 586) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 6a11 11 0 1 1 22 0M0 6l5 -7"/></g>
+<text x="881" y="616" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Daily limits</text>
+<text x="881" y="632" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">per user and total</text>
+<text x="705" y="662" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">says what it does not cover  ·  secret-key phone line  ·  no audio stored  ·  app reconnects</text>
+<rect x="470" y="704" width="470" height="92" rx="22" fill="#ffffff" stroke="#f0c36d" stroke-width="1.5" stroke-dasharray="6 5"/>
+<g transform="translate(548 730) scale(1)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-8" rx="10" ry="4"/><path d="M-10 -8v16c0 5 20 5 20 0v-16M-10 0c0 5 20 5 20 0"/></g>
+<text x="548" y="762" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Firestore</text>
+<text x="548" y="778" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">usage, transcripts</text>
+<g transform="translate(705 730) scale(1)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 -12l-9 14h7l-2 10 9 -14h-7z"/></g>
+<text x="705" y="762" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Price cache</text>
+<text x="705" y="778" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">works if feed is slow</text>
+<g transform="translate(862 730) scale(1)" fill="none" stroke="#d97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -7h16M-6 0h16M-6 7h16M-11 -7h.5M-11 0h.5M-11 7h.5"/></g>
+<text x="862" y="762" font-size="12.5" fill="#14211f" font-weight="700" text-anchor="middle">Village list</text>
+<text x="862" y="778" font-size="11.5" fill="#6b7673" font-weight="400" text-anchor="middle">found without maps</text>
+<path d="M800 194 L800 224" fill="none" stroke="#9aa5a1" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="800" cy="209.0" r="4" fill="#14211f"/>
+<path d="M705 486 L705 514" fill="none" stroke="#9aa5a1" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="705" cy="500.0" r="4" fill="#14211f"/>
+<path d="M705 676 L705 704" fill="none" stroke="#9aa5a1" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="705" cy="690.0" r="4" fill="#14211f"/>
+<text x="1000" y="232" font-size="25" fill="#14211f" font-weight="800" text-anchor="start">What you get</text>
+<rect x="1000" y="248" width="280" height="80" rx="18" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="1000" cy="288" r="4" fill="#14211f"/>
+<g transform="translate(1034 288) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -4h5l7 -6v20l-7 -6h-5zM6 -5q5 5 0 10M9 -9q9 9 0 18"/></g>
+<text x="1062" y="284" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="start">Spoken answer</text>
+<text x="1062" y="305" font-size="12" fill="#6b7673" font-weight="400" text-anchor="start">short, with the price's date</text>
+<path d="M940 350 C975 350 965 288 1000 288" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<circle cx="940" cy="350" r="4" fill="#14211f"/>
+<rect x="1000" y="352" width="280" height="80" rx="18" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="1000" cy="392" r="4" fill="#14211f"/>
+<g transform="translate(1034 392) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-9" width="22" height="18" rx="3"/><path d="M-11 -2h22M-6 4h7"/></g>
+<text x="1062" y="388" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="start">Mandi price table</text>
+<text x="1062" y="409" font-size="12" fill="#6b7673" font-weight="400" text-anchor="start">all mandis, money in hand</text>
+<path d="M940 350 C975 350 965 392 1000 392" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<circle cx="940" cy="350" r="4" fill="#14211f"/>
+<rect x="1000" y="456" width="280" height="80" rx="18" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="1000" cy="496" r="4" fill="#14211f"/>
+<g transform="translate(1034 496) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -7h16M-6 0h16M-6 7h16M-11 -7h.5M-11 0h.5M-11 7h.5"/></g>
+<text x="1062" y="492" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="start">Mandi rates screen</text>
+<text x="1062" y="513" font-size="12" fill="#6b7673" font-weight="400" text-anchor="start">every mandi, week's change</text>
+<path d="M940 350 C975 350 965 496 1000 496" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<circle cx="940" cy="350" r="4" fill="#14211f"/>
+<rect x="1000" y="560" width="280" height="80" rx="18" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="1000" cy="600" r="4" fill="#14211f"/>
+<g transform="translate(1034 600) scale(1)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-5" r="5"/><path d="M-10 11c0-12 20-12 20 0"/></g>
+<text x="1062" y="596" font-size="14.5" fill="#14211f" font-weight="800" text-anchor="start">Remembered by name</text>
+<text x="1062" y="617" font-size="12" fill="#6b7673" font-weight="400" text-anchor="start">greeted on the next call</text>
+<path d="M940 592 C975 592 965 600 1000 600" fill="none" stroke="#9aa5a1" stroke-width="1.5"/>
+<circle cx="940" cy="592" r="4" fill="#14211f"/>
+<text x="1330" y="232" font-size="25" fill="#14211f" font-weight="800" text-anchor="start">Admin panel</text>
+<rect x="1330" y="248" width="230" height="548" rx="22" fill="#f4f6f5" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="1445" cy="300" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(1445 300) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="-4" cy="-4" r="4"/><path d="M-12 10c0 -10 16 -10 16 0M4 -8a4 4 0 0 1 0 8M7 2c4 1 5 4 5 8"/></g>
+<text x="1445" y="350" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Users</text>
+<text x="1445" y="367" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">block or delete</text>
+<circle cx="1445" cy="428" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(1445 428) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -7h16M-6 0h16M-6 7h16M-11 -7h.5M-11 0h.5M-11 7h.5"/></g>
+<text x="1445" y="478" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Calls</text>
+<text x="1445" y="495" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">transcripts, 7 days</text>
+<circle cx="1445" cy="556" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(1445 556) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 11c-12 -13 -8 -22 0 -22s12 9 0 22z"/><circle cx="0" cy="-3" r="3"/></g>
+<text x="1445" y="606" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Demand</text>
+<text x="1445" y="623" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">crops, villages missed</text>
+<circle cx="1445" cy="684" r="31" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.8" stroke-dasharray="5 5"/>
+<g transform="translate(1445 684) scale(1.15)" fill="none" stroke="#14211f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -11v10M-6 -8a11 11 0 1 0 12 0"/></g>
+<text x="1445" y="734" font-size="14" fill="#14211f" font-weight="800" text-anchor="middle">Controls</text>
+<text x="1445" y="751" font-size="12" fill="#6b7673" font-weight="400" text-anchor="middle">limits and off switch</text>
+<path d="M1540 194 L1540 248" fill="none" stroke="#9aa5a1" stroke-width="1.5" stroke-dasharray="2 6"/>
+<circle cx="1540" cy="221" r="4" fill="#14211f"/>
+<text x="40" y="840" font-size="16" fill="#14211f" font-weight="800" text-anchor="start">Tech stack</text>
+<rect x="40" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="54" y="879" font-size="11" fill="#6b7673" font-weight="800" text-anchor="start">CLIENT</text>
+<text x="54" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">HTML · JS · Android</text>
+<rect x="231" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="245" y="879" font-size="11" fill="#6b7673" font-weight="800" text-anchor="start">API</text>
+<text x="245" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">Python · FastAPI</text>
+<rect x="422" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="436" y="879" font-size="11" fill="#2563eb" font-weight="800" text-anchor="start">AI</text>
+<text x="436" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">gemini-4-live</text>
+<rect x="613" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="627" y="879" font-size="11" fill="#16a34a" font-weight="800" text-anchor="start">FACTS</text>
+<text x="627" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">plain Python</text>
+<rect x="804" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="818" y="879" font-size="11" fill="#d97706" font-weight="800" text-anchor="start">STORAGE</text>
+<text x="818" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">Firestore</text>
+<rect x="995" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1009" y="879" font-size="11" fill="#6b7673" font-weight="800" text-anchor="start">TELEPHONY</text>
+<text x="1009" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">VoiceLink</text>
+<rect x="1186" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1200" y="879" font-size="11" fill="#6b7673" font-weight="800" text-anchor="start">HOSTING</text>
+<text x="1200" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">Vercel, Mumbai</text>
+<rect x="1377" y="856" width="181" height="58" rx="12" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1391" y="879" font-size="11" fill="#6b7673" font-weight="800" text-anchor="start">TESTS</text>
+<text x="1391" y="901" font-size="13.5" fill="#14211f" font-weight="700" text-anchor="start">pytest · evals</text>
+<rect x="40" y="946" width="62" height="62" rx="16" fill="#ffffff" stroke="#c9d1ce" stroke-width="1.5"/>
+<rect x="55" y="961" width="32" height="32" rx="9" fill="#0b5756"/>
+<g transform="translate(71 977) scale(0.85)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-4" y="-11" width="8" height="14" rx="4"/><path d="M-8 -1a8 8 0 0 0 16 0M0 7v5M-5 12h10"/></g>
+<text x="120" y="978" font-size="28" fill="#14211f" font-weight="800" text-anchor="start">मंडी काका</text>
+<text x="120" y="1002" font-size="13.5" fill="#6b7673" font-weight="400" text-anchor="start">System architecture · a voice guide for where farmers should sell</text>
+<circle cx="1330" cy="979" r="5.5" fill="#2563eb"/>
+<text x="1343" y="984" font-size="13.5" fill="#6b7673" font-weight="400" text-anchor="start">AI</text>
+<circle cx="1385" cy="979" r="5.5" fill="#16a34a"/>
+<text x="1398" y="984" font-size="13.5" fill="#6b7673" font-weight="400" text-anchor="start">Plain code</text>
+<circle cx="1495" cy="979" r="5.5" fill="#d97706"/>
+<text x="1508" y="984" font-size="13.5" fill="#6b7673" font-weight="400" text-anchor="start">Storage</text>
+</svg>

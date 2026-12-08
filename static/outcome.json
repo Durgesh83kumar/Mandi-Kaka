@@ -1,0 +1,253 @@
+{
+ "from": "09 Oct",
+ "to": "07 Dec 2026",
+ "quintals": 20,
+ "rates": [
+  3,
+  4.5,
+  6.5
+ ],
+ "middle": 4.5,
+ "origins": [
+  "Chinhat",
+  "Malihabad",
+  "Mohanlalganj"
+ ],
+ "names": {
+  "Potato": "आलू",
+  "Tomato": "टमाटर",
+  "Wheat": "गेहूँ",
+  "Onion": "प्याज़"
+ },
+ "results": {
+  "Potato": {
+   "nearest": {
+    "3": {
+     "trips": 75,
+     "better": 25,
+     "same": 50,
+     "worse": 0,
+     "average": 1932,
+     "worst": 0
+    },
+    "4.5": {
+     "trips": 75,
+     "better": 25,
+     "same": 50,
+     "worse": 0,
+     "average": 1683,
+     "worst": 0
+    },
+    "6.5": {
+     "trips": 75,
+     "better": 21,
+     "same": 52,
+     "worse": 2,
+     "average": 1226,
+     "worst": -655
+    }
+   },
+   "lucknow": {
+    "3": {
+     "trips": 80,
+     "better": 31,
+     "same": 49,
+     "worse": 0,
+     "average": 2288,
+     "worst": 0
+    },
+    "4.5": {
+     "trips": 76,
+     "better": 27,
+     "same": 49,
+     "worse": 0,
+     "average": 1797,
+     "worst": 0
+    },
+    "6.5": {
+     "trips": 76,
+     "better": 23,
+     "same": 51,
+     "worse": 2,
+     "average": 1337,
+     "worst": -655
+    }
+   }
+  },
+  "Tomato": {
+   "nearest": {
+    "3": {
+     "trips": 38,
+     "better": 12,
+     "same": 26,
+     "worse": 0,
+     "average": 2327,
+     "worst": 0
+    },
+    "4.5": {
+     "trips": 38,
+     "better": 12,
+     "same": 26,
+     "worse": 0,
+     "average": 2228,
+     "worst": 0
+    },
+    "6.5": {
+     "trips": 38,
+     "better": 12,
+     "same": 26,
+     "worse": 0,
+     "average": 2095,
+     "worst": 0
+    }
+   },
+   "lucknow": {
+    "3": {
+     "trips": 30,
+     "better": 0,
+     "same": 24,
+     "worse": 6,
+     "average": -2514,
+     "worst": -13455
+    },
+    "4.5": {
+     "trips": 30,
+     "better": 0,
+     "same": 24,
+     "worse": 6,
+     "average": -2612,
+     "worst": -14182
+    },
+    "6.5": {
+     "trips": 30,
+     "better": 0,
+     "same": 24,
+     "worse": 6,
+     "average": -2742,
+     "worst": -15152
+    }
+   }
+  },
+  "Wheat": {
+   "nearest": {
+    "3": {
+     "trips": 156,
+     "better": 69,
+     "same": 73,
+     "worse": 14,
+     "average": 808,
+     "worst": -7035
+    },
+    "4.5": {
+     "trips": 156,
+     "better": 55,
+     "same": 85,
+     "worse": 16,
+     "average": 545,
+     "worst": -2697
+    },
+    "6.5": {
+     "trips": 156,
+     "better": 33,
+     "same": 102,
+     "worse": 21,
+     "average": 204,
+     "worst": -4343
+    }
+   },
+   "lucknow": {
+    "3": {
+     "trips": 155,
+     "better": 115,
+     "same": 26,
+     "worse": 14,
+     "average": 1632,
+     "worst": -12874
+    },
+    "4.5": {
+     "trips": 155,
+     "better": 102,
+     "same": 37,
+     "worse": 16,
+     "average": 1431,
+     "worst": -12680
+    },
+    "6.5": {
+     "trips": 155,
+     "better": 82,
+     "same": 52,
+     "worse": 21,
+     "average": 1173,
+     "worst": -12422
+    }
+   }
+  },
+  "Onion": {
+   "nearest": {
+    "3": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    },
+    "4.5": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    },
+    "6.5": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    }
+   },
+   "lucknow": {
+    "3": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    },
+    "4.5": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    },
+    "6.5": {
+     "trips": 42,
+     "better": 0,
+     "same": 42,
+     "worse": 0,
+     "average": 0,
+     "worst": 0
+    }
+   }
+  }
+ },
+ "example": {
+  "origin": "Malihabad",
+  "date": "26 Oct 2026",
+  "usual": "Lucknow",
+  "advised": "Unnao",
+  "usual_price": 700,
+  "advised_price": 1100,
+  "usual_km": 28,
+  "advised_km": 54,
+  "usual_net": 11484,
+  "advised_net": 17135,
+  "gain": 5650
+ }
+}
